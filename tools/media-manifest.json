@@ -606,5 +606,117 @@
     "bytes": 93232
    }
   }
+ },
+ "abdelwahab-ahmed": {
+  "folder": "team",
+  "source": "team/abdelwahab-ahmed.jpeg",
+  "sizes": {
+   "640": {
+    "w": 640,
+    "h": 800,
+    "bytes": 22642
+   },
+   "1080": {
+    "w": 1080,
+    "h": 1350,
+    "bytes": 45684
+   }
+  }
+ },
+ "neven-wahdan": {
+  "folder": "team",
+  "source": "team/neven-wahdan.jpeg",
+  "sizes": {
+   "640": {
+    "w": 640,
+    "h": 800,
+    "bytes": 21508
+   },
+   "1080": {
+    "w": 1080,
+    "h": 1350,
+    "bytes": 43054
+   }
+  }
+ },
+ "habiba-osama": {
+  "folder": "team",
+  "source": "team/habiba-osama.jpeg",
+  "sizes": {
+   "640": {
+    "w": 640,
+    "h": 800,
+    "bytes": 24788
+   },
+   "1080": {
+    "w": 1080,
+    "h": 1350,
+    "bytes": 51210
+   }
+  }
+ },
+ "mohamed-wael": {
+  "folder": "team",
+  "source": "team/mohamed-wael.jpeg",
+  "sizes": {
+   "640": {
+    "w": 640,
+    "h": 800,
+    "bytes": 21506
+   },
+   "1080": {
+    "w": 1080,
+    "h": 1350,
+    "bytes": 42722
+   }
+  }
+ },
+ "asma-abdo": {
+  "folder": "team",
+  "source": "team/asma-abdo.jpeg",
+  "sizes": {
+   "640": {
+    "w": 640,
+    "h": 800,
+    "bytes": 24348
+   },
+   "1080": {
+    "w": 1080,
+    "h": 1350,
+    "bytes": 50740
+   }
+  }
+ },
+ "malak-abdelkader": {
+  "folder": "team",
+  "source": "team/malak-abdelkader.jpeg",
+  "sizes": {
+   "640": {
+    "w": 640,
+    "h": 800,
+    "bytes": 21308
+   },
+   "1080": {
+    "w": 1080,
+    "h": 1350,
+    "bytes": 42068
+   }
+  }
+ },
+ "abdullah-tarek": {
+  "folder": "team",
+  "source": "team/abdullah-tarek.jpeg",
+  "sizes": {
+   "640": {
+    "w": 640,
+    "h": 800,
+    "bytes": 20562
+   },
+   "1080": {
+    "w": 1080,
+    "h": 1350,
+    "bytes": 41310
+   }
+  }
  }
 }

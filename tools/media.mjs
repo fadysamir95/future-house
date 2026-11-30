@@ -140,6 +140,17 @@ const slide = (file, newName, n, topic, topicAr) => ({
 	alt: { en: `Property investment tip ${n}: ${topic}. Slide from a Future House educational post.`, ar: `نصيحة الاستثمار العقاري ${n}: ${topicAr}. شريحة من منشور تعليمي لشركة فيوتشر هاوس.` }
 });
 
+/* Team-leader portraits supplied by the client (2026-11-30). The file lives in images/team/ (path relative to images/),
+   named after the person printed on the card; the site uses its optimised WebP versions (<name>-640.webp, <name>-1080.webp). */
+const leader = (person) => {
+	const slug = person.toLowerCase().replace(/ /g, '-');
+	return {
+		file: `team/${slug}.jpeg`, folder: 'team', newName: slug, kind: 'teamleader', person,
+		role: { en: 'Team Leader', ar: 'قائد فريق' },
+		alt: { en: `Team Leader: ${person}, Future House, 2026.`, ar: `قائد فريق: ${person}، فيوتشر هاوس، 2026.` }
+	};
+};
+
 export const USED = [
 	/* Developments (third-party developments promoted by Future House; names/locations only as printed on the posters) */
 	dev('fb_043.jpg', 'sarai-compound-new-cairo-madinet-masr', 'Sarai Compound', 'Madinet Masr', { en: 'New Cairo', ar: 'القاهرة الجديدة' },
@@ -205,6 +216,9 @@ export const USED = [
 	promo('fb_096.jpg', 'promotion-yahia-badawy-property-consultant', 'Yahia Badawy', 'Property Consultant', 'استشاري عقاري'),
 	promo('fb_090.jpg', 'promotion-adham-el-kady-senior-property-consultant', 'Adham El Kady', 'Senior Property Consultant', 'استشاري عقاري أول'),
 	promo('fb_097.jpg', 'promotion-amr-adel-senior-property-consultant', 'Amr Adel', 'Senior Property Consultant', 'استشاري عقاري أول'),
+
+	/* Team page: team leaders (order = the order of the supplied files) */
+	...['Abdelwahab Ahmed', 'Neven Wahdan', 'Habiba Osama', 'Mohamed Wael', 'Asma Abdo', 'Malak Abdelkader', 'Abdullah Tarek'].map(leader),
 
 	/* Insights: "5 keys to property investment success" carousel */
 	{ file: 'fb_077.jpg', folder: 'insights', newName: 'five-keys-property-investment-cover', kind: 'slide', n: 0,

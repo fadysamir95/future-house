@@ -365,6 +365,7 @@ function personCard(name, lang, i, cols = 'col-lg-3 col-md-4 col-sm-6 col-xs-6')
 	const u = byName(name), p = T[lang].pages2.team;
 	let line = '';
 	if (u.kind === 'promotion') line = lang === 'ar' ? u.titleAr : u.title;
+	else if (u.kind === 'teamleader') line = u.role[lang];
 	else if (u.kind === 'rank') line = `${p.rank} ${u.rank}`;
 	else if (u.kind === 'bestemployee') line = `${p.bestH} · ${p.bestDate}`;
 	const heading = u.person ? `<h3>${bdi(u.person)}</h3>` : '';
@@ -372,7 +373,7 @@ function personCard(name, lang, i, cols = 'col-lg-3 col-md-4 col-sm-6 col-xs-6')
 }
 
 const DEV_ORDER = ['sarai-compound-new-cairo-madinet-masr', 'el-patio-oro-new-cairo-la-vista', 'creeks-mmg-lagoon-villas', 'waterfront-towers-night-view', 'alex-west-residential-complex', 'masaya-sidi-abdel-rahman-villa', 'muruj-residential-tower', 'seashore-water-side-apartments', 'rivers-ras-el-hekma-unit-types'];
-const PROMO_ORDER = USED.filter((u) => u.kind === 'promotion').map((u) => u.newName);
+const TEAM_ORDER = USED.filter((u) => u.kind === 'teamleader').map((u) => u.newName);   // the Team page's main grid (the earlier 'promotion' cards are no longer shown)
 const RANK_ORDER = ['top-performers-q2-2026-announcement', ...USED.filter((u) => u.kind === 'rank').map((u) => u.newName)];
 const CAMPAIGNS = USED.filter((u) => u.kind === 'campaign').map((u) => u.newName);
 
@@ -669,7 +670,7 @@ function pageTeam(lang) {
 		<h3 class="fh-subhead"${rv()}>${esc(p.promoH)}</h3>
 		<p class="fh-subp">${esc(p.promoP)}</p>
 		<div class="row fh-row-equal">
-${PROMO_ORDER.map((n, i) => personCard(n, lang, i)).join('\n')}
+${TEAM_ORDER.map((n, i) => personCard(n, lang, i)).join('\n')}
 		</div>
 	</div>
 </section>

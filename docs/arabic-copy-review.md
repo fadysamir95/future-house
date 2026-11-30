@@ -49,7 +49,7 @@ Generated from `tools/copy.mjs`. Please proofread the **Arabic** column and send
 | `meta.projects.title` | Featured Developments | Future House Real Estate Marketing | المشروعات المميزة | فيوتشر هاوس للتسويق العقاري | |
 | `meta.projects.desc` | Developments marketed by Future House, including Sarai, El Patio Oro, Creeks, Alex West and more. Contact us for current offers. | مشروعات تسوّقها فيوتشر هاوس، منها سراي وإل باتيو أورو وكريكس وأليكس ويست وغيرها. تواصل معنا لمعرفة العروض الحالية. | |
 | `meta.team.title` | Our Team | Future House Real Estate Marketing & Brokerage | فريقنا | فيوتشر هاوس للتسويق والسمسرة العقارية | |
-| `meta.team.desc` | Meet the property advisors and consultants of Future House, plus the top performers and promotions announced on our official channels. | تعرّف على المستشارين والاستشاريين العقاريين في فيوتشر هاوس، وأفضل الأداءات والترقيات المعلنة عبر قنواتنا الرسمية. | |
+| `meta.team.desc` | Meet the team leaders of Future House, plus the top performers announced on our official channels. | تعرّف على قادة الفرق في فيوتشر هاوس، وأفضل الأداءات المعلنة عبر قنواتنا الرسمية. | |
 | `meta.insights.title` | Property Buying & Investment Tips | Future House | مقالات ونصائح عقارية | الشراء والاستثمار | فيوتشر هاوس | |
 | `meta.insights.desc` | Practical guidance for property buyers and investors: a first-time buyer checklist and five keys to property investment success. | إرشادات عملية للمشترين والمستثمرين: قائمة تحقق لمشتري العقار لأول مرة، وخمسة مفاتيح لنجاح الاستثمار العقاري. | |
 | `meta.index.title` | Future House | Real Estate Marketing & Brokerage, Alexandria | فيوتشر هاوس | تسويق وسمسرة عقارية في الإسكندرية | |
@@ -205,8 +205,8 @@ Generated from `tools/copy.mjs`. Please proofread the **Arabic** column and send
 | `pages2.team.sub` | The people behind Future House | من يقف خلف فيوتشر هاوس | |
 | `pages2.team.h2` | Our property advisors and consultants | مستشارونا واستشاريونا العقاريون | |
 | `pages2.team.p` | Announcements from our official channels celebrating the members of our sales team. | إعلانات من قنواتنا الرسمية تحتفي بأعضاء فريق المبيعات لدينا. | |
-| `pages2.team.promoH` | Promotions | الترقيات | |
-| `pages2.team.promoP` | Team members promoted to new positions, as announced on our official channels. | أعضاء الفريق الذين تمت ترقيتهم إلى مناصب جديدة، كما أُعلن على قنواتنا الرسمية. | |
+| `pages2.team.promoH` | Team leaders | قادة الفرق | |
+| `pages2.team.promoP` | Meet the team leaders of Future House. | تعرّف على قادة الفرق في فيوتشر هاوس. | |
 | `pages2.team.rankH` | Top performers | أفضل الأداءات | |
 | `pages2.team.rankP` | Our top performers of the last quarter (Q2 2026), as announced on our official channels. | أفضل أداءً لدينا في الربع الأخير (الربع الثاني من 2026)، كما أُعلن على قنواتنا الرسمية. | |
 | `pages2.team.bestH` | Employee of the month | موظف الشهر | |
@@ -336,6 +336,13 @@ Names of people and third-party projects are kept in Latin script exactly as pri
 | `promotion-yahia-badawy-property-consultant` | Promotion announcement: Yahia Badawy, new position Property Consultant. | إعلان ترقية: Yahia Badawy، المسمى الوظيفي الجديد: استشاري عقاري. | |
 | `promotion-adham-el-kady-senior-property-consultant` | Promotion announcement: Adham El Kady, new position Senior Property Consultant. | إعلان ترقية: Adham El Kady، المسمى الوظيفي الجديد: استشاري عقاري أول. | |
 | `promotion-amr-adel-senior-property-consultant` | Promotion announcement: Amr Adel, new position Senior Property Consultant. | إعلان ترقية: Amr Adel، المسمى الوظيفي الجديد: استشاري عقاري أول. | |
+| `abdelwahab-ahmed` | Team Leader: Abdelwahab Ahmed, Future House, 2026. | قائد فريق: Abdelwahab Ahmed، فيوتشر هاوس، 2026. | |
+| `neven-wahdan` | Team Leader: Neven Wahdan, Future House, 2026. | قائد فريق: Neven Wahdan، فيوتشر هاوس، 2026. | |
+| `habiba-osama` | Team Leader: Habiba Osama, Future House, 2026. | قائد فريق: Habiba Osama، فيوتشر هاوس، 2026. | |
+| `mohamed-wael` | Team Leader: Mohamed Wael, Future House, 2026. | قائد فريق: Mohamed Wael، فيوتشر هاوس، 2026. | |
+| `asma-abdo` | Team Leader: Asma Abdo, Future House, 2026. | قائد فريق: Asma Abdo، فيوتشر هاوس، 2026. | |
+| `malak-abdelkader` | Team Leader: Malak Abdelkader, Future House, 2026. | قائد فريق: Malak Abdelkader، فيوتشر هاوس، 2026. | |
+| `abdullah-tarek` | Team Leader: Abdullah Tarek, Future House, 2026. | قائد فريق: Abdullah Tarek، فيوتشر هاوس، 2026. | |
 | `five-keys-property-investment-cover` | Cover slide: "5 keys to property investment success", a hand holding a model house. From a Future House educational post. | شريحة الغلاف: «5 مفاتيح لنجاح الاستثمار العقاري»، يد تحمل نموذج منزل. من منشور تعليمي لشركة فيوتشر هاوس. | |
 | `property-investment-key-1-timing` | Property investment tip 1: timing. Slide from a Future House educational post. | نصيحة الاستثمار العقاري 1: التوقيت. شريحة من منشور تعليمي لشركة فيوتشر هاوس. | |
 | `property-investment-key-2-location` | Property investment tip 2: location. Slide from a Future House educational post. | نصيحة الاستثمار العقاري 2: الموقع. شريحة من منشور تعليمي لشركة فيوتشر هاوس. | |
@@ -349,3 +356,4 @@ Names of people and third-party projects are kept in Latin script exactly as pri
 | Property Advisor | مستشار عقاري |
 | Property Consultant | استشاري عقاري |
 | Senior Property Consultant | استشاري عقاري أول |
+| Team Leader | قائد فريق |

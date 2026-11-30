@@ -75,7 +75,7 @@ export const T = {
 			},
 			team: {
 				title: 'Our Team | Future House Real Estate Marketing & Brokerage',
-				desc: 'Meet the property advisors and consultants of Future House, plus the top performers and promotions announced on our official channels.'
+				desc: 'Meet the team leaders of Future House, plus the top performers announced on our official channels.'
 			},
 			insights: {
 				title: 'Property Buying & Investment Tips | Future House',
@@ -197,7 +197,7 @@ export const T = {
 			team: {
 				title: 'Our Team', sub: 'The people behind Future House', h2: 'Our property advisors and consultants',
 				p: 'Announcements from our official channels celebrating the members of our sales team.',
-				promoH: 'Promotions', promoP: 'Team members promoted to new positions, as announced on our official channels.',
+				promoH: 'Team leaders', promoP: 'Meet the team leaders of Future House.',
 				rankH: 'Top performers', rankP: 'Our top performers of the last quarter (Q2 2026), as announced on our official channels.',
 				bestH: 'Employee of the month', bestDate: 'August 2025', rank: 'Rank'
 			},
@@ -299,7 +299,7 @@ export const T = {
 			},
 			team: {
 				title: 'فريقنا | فيوتشر هاوس للتسويق والسمسرة العقارية',
-				desc: 'تعرّف على المستشارين والاستشاريين العقاريين في فيوتشر هاوس، وأفضل الأداءات والترقيات المعلنة عبر قنواتنا الرسمية.'
+				desc: 'تعرّف على قادة الفرق في فيوتشر هاوس، وأفضل الأداءات المعلنة عبر قنواتنا الرسمية.'
 			},
 			insights: {
 				title: 'مقالات ونصائح عقارية | الشراء والاستثمار | فيوتشر هاوس',
@@ -421,7 +421,7 @@ export const T = {
 			team: {
 				title: 'فريقنا', sub: 'من يقف خلف فيوتشر هاوس', h2: 'مستشارونا واستشاريونا العقاريون',
 				p: 'إعلانات من قنواتنا الرسمية تحتفي بأعضاء فريق المبيعات لدينا.',
-				promoH: 'الترقيات', promoP: 'أعضاء الفريق الذين تمت ترقيتهم إلى مناصب جديدة، كما أُعلن على قنواتنا الرسمية.',
+				promoH: 'قادة الفرق', promoP: 'تعرّف على قادة الفرق في فيوتشر هاوس.',
 				rankH: 'أفضل الأداءات', rankP: 'أفضل أداءً لدينا في الربع الأخير (الربع الثاني من 2026)، كما أُعلن على قنواتنا الرسمية.',
 				bestH: 'موظف الشهر', bestDate: 'أغسطس 2025', rank: 'المركز'
 			},

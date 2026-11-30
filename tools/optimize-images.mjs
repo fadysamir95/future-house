@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Copies the USED images from images/social_media_images/ (originals are only
+/* Optimises the USED images (originals are only
  * read, never modified) into the website asset folders as optimised WebP:
  *
  *   images/<folder>/<seo-name>-640.webp    cards / grids
@@ -21,7 +21,7 @@ import { USED } from './media.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = join(ROOT, 'images/social_media_images');
-if (!existsSync(SRC)) { console.error("The original library images/social_media_images/ was deleted at the client's request (2026-11-24). To re-export or re-inventory images, restore the JPEGs into that folder (re-download them from the official social channels); the optimised site copies in images/<folder>/ are unaffected."); process.exit(1); }
+const srcPath = (file) => (file.includes('/') ? join(ROOT, 'images', file) : join(SRC, file));   // 'team/x.jpeg' is relative to images/, a bare name lives in the original library (removed 2026-11-24)
 const WIDTHS = [640, 1080];
 const QUALITY = 0.86;
 const BROWSERS = ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Google/Chrome/Application/chrome.exe'];
@@ -31,9 +31,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // tiny static server for the source folder (read-only)
 const server = http.createServer((q, r) => {
-	const f = join(SRC, decodeURIComponent(q.url.slice(1)));
+	const rel = decodeURIComponent(q.url.slice(1)), f = rel.includes('/') ? join(ROOT, 'images', rel) : join(SRC, rel);
 	if (q.url === '/') { r.writeHead(200, { 'content-type': 'text/html' }); return r.end('<canvas id=c></canvas>'); }
-	if (!f.startsWith(SRC) || !existsSync(f)) { r.writeHead(404); return r.end(); }
+	if (!(f.startsWith(SRC) || f.startsWith(join(ROOT, 'images'))) || !existsSync(f)) { r.writeHead(404); return r.end(); }
 	r.writeHead(200, { 'content-type': 'image/jpeg' }); r.end(readFileSync(f));
 }).listen(0);
 const port = server.address().port;
@@ -64,10 +64,13 @@ const encode = async (file, width) => {
 	return r.result.result.value;
 };
 
-const manifest = {};
+const manifestPath = join(ROOT, 'tools/media-manifest.json');
+const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {};
+let done = 0;
 let totalBytes = 0;
 for (const u of USED) {
-	if (!existsSync(join(SRC, u.file))) throw new Error(`Missing source image: ${u.file}`);
+	if (!existsSync(srcPath(u.file))) { console.log('skip (source not available, existing output kept):', u.file); continue; }
+	done++;
 	mkdirSync(join(ROOT, 'images', u.folder), { recursive: true });
 	manifest[u.newName] = { folder: u.folder, source: u.file, sizes: {} };
 	for (const width of WIDTHS) {
@@ -79,8 +82,8 @@ for (const u of USED) {
 	}
 	console.log(u.file.padEnd(11), '->', `${u.folder}/${u.newName}`, `${manifest[u.newName].sizes[1080].w}x${manifest[u.newName].sizes[1080].h}`, `${Math.round(manifest[u.newName].sizes[1080].bytes / 1024)} KB`);
 }
-writeFileSync(join(ROOT, 'tools/media-manifest.json'), JSON.stringify(manifest, null, 1));
-console.log(`\n${USED.length} images, ${USED.length * WIDTHS.length} files, ${(totalBytes / 1048576).toFixed(1)} MB total`);
+writeFileSync(manifestPath, JSON.stringify(manifest, null, 1));
+console.log(`\n${done} images processed (${done * WIDTHS.length} files, ${(totalBytes / 1048576).toFixed(1)} MB); ${USED.length - done} skipped (source not available; their existing outputs are kept)`);
 ws.close(); proc.kill(); server.close();
 await sleep(500);
 try { (await import('node:fs')).rmSync(profile, { recursive: true, force: true }); } catch {}
