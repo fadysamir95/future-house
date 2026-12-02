@@ -212,6 +212,7 @@ function footer(lang) {
 				<p class="copy">&copy; ${YEAR} <a href="index.html">${esc(COMPANY.name[lang])}</a>. ${esc(f.rights)}</p>
 				<p class="legal">${legalLinks(lang)}</p>
 				<p class="tag">${esc(f.tagline)}</p>
+					<p class="credit">${esc(f.designedBy)} <a href="https://fady-samir.me/" target="_blank" rel="noopener">Fady Samir</a></p>
 			</div>
 		</div>
 	</div>

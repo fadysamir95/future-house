@@ -697,3 +697,8 @@ html[dir="rtl"] .fh-consent-btn { text-transform: none; font-size: 15px; }
 .fh-legal li { margin: 0 0 10px; font-size: 17px; line-height: 1.75; }
 .fh-legal p { font-size: 17px; line-height: 1.8; }
 .fh-legal-meta { color: var(--fh-muted); font-size: 15px !important; margin-bottom: 18px; }
+
+/* Designer credit */
+.fh-footer-bottom .credit a { color: rgba(255, 255, 255, .88); text-decoration: underline; text-underline-offset: 3px; }
+.fh-footer-bottom .credit a:hover { color: #fff; }
+.fh-footer-bottom .credit a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
